@@ -88,7 +88,7 @@ window.SITE_CONFIG = {
       summary: "Johns Hopkins Aramco Healthcare 的居家醫院分層負責制度，以及多智能體分診框架。",
       tags: ["居家醫院", "AI 分診", "案例研究"], color: "#006c35" },
 
-    { category: "country", file: "Netherland_HAH.html", badge: "荷", place: "荷蘭", title: "Zorg bij jou 混合照護",
+    { category: "country", file: "Netherland_HaH.html", badge: "荷", place: "荷蘭", title: "Zorg bij jou 混合照護",
       summary: "跨院共用醫療服務中心的居家監測七層分層負責制度，以及 Zvw／Wlz／Wmo 三法財源與 HiX 資料匯流。",
       tags: ["混合照護", "分層負責", "案例研究"], color: "#e3620c" },
      
